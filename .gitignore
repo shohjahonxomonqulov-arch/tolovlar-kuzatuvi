@@ -1,0 +1,8 @@
+﻿*.exe
+*.out
+*.o
+main
+tolovlar
+.idea/
+.vscode/
+cmake-build-*/
